@@ -18,11 +18,12 @@
     gap: 10px;
     font-size: 18px;
 }
-.hero {
-    text-align: center;
-    margin: 200px auto;
+.hero img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
 }
-
 .concept {
     text-align: center;
     font-size: 50px;
