@@ -21,15 +21,11 @@
 
 .hero {
     text-align: center;
-    margin: 200px auto;
+    margin: 200px 0;
+    padding: 0;
+    width: 100%;
 }
 
-.hero img {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-}
 .hero img {
     display: block;
     width: 100%;
